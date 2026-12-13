@@ -2,3 +2,6 @@
 
 /* V1.1 About SoftwareGenies */
 #about{background:radial-gradient(ellipse at 85% 45%,#10325c66,transparent 70%)}#about h2 span{color:#48caff}.about-layout{display:grid;grid-template-columns:1.45fr 1fr;gap:24px;align-items:stretch}.about-story{background:#0c182b}.about-values{border-left:3px solid #e8c36a}.about-values .about-tagline{color:#f2ce78;font-weight:800;font-size:20px}.about-values .button{margin-top:8px}nav{flex-wrap:wrap}@media(max-width:760px){.about-layout{grid-template-columns:1fr}nav{gap:12px 18px}}
+
+
+.hero-media{min-width:0;display:grid;gap:16px}.hero-media img{display:block}.hero-summary{border-left:3px solid #e8c36a;padding:4px 18px}.hero-summary h3{color:#63d7ff;margin:0 0 8px}.hero-summary p{color:#bdcde0;margin:8px 0}.consent{border:1px solid #294964;border-radius:8px;padding:14px;margin:16px 0}.consent label{display:flex;align-items:flex-start;gap:10px;font-size:14px;font-weight:400}.consent input{width:18px;height:18px;flex:none;margin:4px 0}.legal{max-width:900px;margin:auto}.legal h2{font-size:24px;margin:30px 0 12px}.legal p{color:#bdcde0}
